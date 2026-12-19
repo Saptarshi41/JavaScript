@@ -20,4 +20,4 @@ console.log('2'===2)//it also checks datatype
 console.log(true=='1')
 console.log(true==='1')
 
-
+console.log(Number(null))
