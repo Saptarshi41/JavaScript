@@ -1,3 +1,1 @@
-console.log(+(2==1))
-// console.log(+2);
-// console.log('2'>1);
+const g=new String('deep')
