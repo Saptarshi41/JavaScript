@@ -58,4 +58,24 @@ console.log(Object.entries(a));
 
 console.log(a.hasOwnProperty('deep'));//to check if value exist or not
 
+let course={
+    name:'js',
+    price:'999',
+    instructor:'deep'
+}
 
+const{instructor:teacher}=course
+
+console.log(teacher);
+
+// {
+//     'name':'deep',
+//     'ag':19,
+//     'price':'free'
+// }//apis
+
+[
+    {},
+    {},
+    {}
+]//another from of api
